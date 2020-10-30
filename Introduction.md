@@ -1,0 +1,1 @@
+The aim of this project is to help newbies programming without any knowledge on any specific langage. It's a visual system, drag'n'drop based, from Google's Blockly framework.
