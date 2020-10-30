@@ -1,2 +1,2 @@
-Introduction
-Thanks
+* Introduction
+* Thanks
