@@ -14,6 +14,13 @@ Accessibilité : modification des types et tailles de polices, des couleurs, dan
 
 [https://mediacad.ac-nantes.fr/m/18544](https://mediacad.ac-nantes.fr/m/18544)
 
+# categories in URL
+![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_toolboxids_in_URL.jpg)
+
+Préparation : sélection des catégories et possibilité de créer des raccourcis pour paramétrer l'espace de travail simplement.
+
+[https://mediacad.ac-nantes.fr/m/18717](https://mediacad.ac-nantes.fr/m/18717)
+
 # skill levels
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_demo_skill_levels.jpg)
 
