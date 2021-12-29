@@ -2,6 +2,7 @@
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_serial_monitor.jpg)
 
 _Grâce à l'API intégrée à Chrome/Chromium depuis plusieurs versions, il est maintenant possible de communiquer avec les ports USB et donc de récupérer de la donnée. Voilà donc le moniteur série nouvelle version, avec graphique, horodatage, export en CSV ou JSON._
+
 Thanks to the API integrated in Chrome/Chromium since several versions, it is now possible to communicate with the USB ports and thus to recover data. So here is the new version of the serial monitor, with graph, timestamp, export in CSV or JSON.
 
 [https://mediacad.ac-nantes.fr/m/18958](https://mediacad.ac-nantes.fr/m/18958)
@@ -10,6 +11,7 @@ Thanks to the API integrated in Chrome/Chromium since several versions, it is no
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_launch_CircuitJS.jpg)
 
 _Plusieurs simulateurs et outils vont venir étoffer le logiciel pour qu’il soit assez complet pour tous les publics. Le premier est l’excellent CircuitJS qui permet de simuler des circuits électroniques._
+
 Several simulators and tools will be added to the software to make it complete enough for all audiences. The first one is the excellent CircuitJS which allows to simulate electronic circuits.
 
 [https://mediacad.ac-nantes.fr/m/18545](https://mediacad.ac-nantes.fr/m/18545)
@@ -20,6 +22,7 @@ Several simulators and tools will be added to the software to make it complete e
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_accessibility.jpg)
 
 _Accessibilité : modification des types et tailles de polices, des couleurs, dans les zones les plus utilisées._
+
 Accessibility: modification of font types and sizes, colours, in the most used areas.
 
 [https://mediacad.ac-nantes.fr/m/18544](https://mediacad.ac-nantes.fr/m/18544)
@@ -28,6 +31,7 @@ Accessibility: modification of font types and sizes, colours, in the most used a
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_toolboxids_in_URL.jpg)
 
 _Préparation : sélection des catégories et possibilité de créer des raccourcis pour paramétrer l'espace de travail simplement._
+
 Preparation: selection of categories and possibility to create shortcuts to easily set up the workspace.
 
 [https://mediacad.ac-nantes.fr/m/18717](https://mediacad.ac-nantes.fr/m/18717)
@@ -36,6 +40,7 @@ Preparation: selection of categories and possibility to create shortcuts to easi
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_demo_skill_levels.jpg)
 
 _Le logiciel compte maintenant 3 niveaux d'apprentissage permettant aux débutants (niveau 1) de n'avoir par défaut que l'interface graphique qui emplit tout l'espace, cela permet de ne se concentrer que sur l'essentiel. Ensuite le niveau 2 est plutôt réservé à ceux qui connaissent et qui vont aller plus loin. Du coup, on utilise des menus pour simplifier le rangement et apparaissent les menus d'outils ainsi que que de contrôle du port USB. Mais surtout il leur est permis de faire modifications et de comparer avec le code initial. Enfin le niveau 3 est réservé à ceux qui ont l'habitude manipuler des menus, et veulent échanger des données. Pour cela différents modules de serveurs apparaissent et vont permettre de rentrer dans "l'Internet des Objets" (IdO en français, IoT pour le reste du monde)._
+
 The software now has 3 learning levels allowing beginners (level 1) to have by default only the graphical interface which fills all the space, this allows to concentrate only on the essential. Then level 2 is reserved for those who know and who will go further. Menus are used to simplify the arrangement and the tool menus and the USB control menus appears. But above all they are allowed to make modifications and compare with the initial code. Finally, level 3 is reserved for those who are used to manipulating menus and want to exchange data. For this, different server modules appear and will allow to enter the "Internet of Things" (IoT).
 
 [https://mediacad.ac-nantes.fr/m/18512](https://mediacad.ac-nantes.fr/m/18512)
@@ -44,6 +49,7 @@ The software now has 3 learning levels allowing beginners (level 1) to have by d
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_responsive_design.jpg)
 
 _Simplification de l'interface._
+
 Simplifying the interface.
 
 [https://mediacad.ac-nantes.fr/m/18352](https://mediacad.ac-nantes.fr/m/18352)
