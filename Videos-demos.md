@@ -1,10 +1,10 @@
 # moniteur série
-![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_accessibility.jpg)
+![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_serial_monitor.jpg)
 
 _Grâce à l'API intégrée à Chrome/Chromium depuis plusieurs versions, il est maintenant possible de communiquer avec les ports USB et donc de récupérer de la donnée. Voilà donc le moniteur série nouvelle version, avec graphique, horodatage, export en CSV ou JSON._
 Thanks to the API integrated in Chrome/Chromium since several versions, it is now possible to communicate with the USB ports and thus to recover data. So here is the new version of the serial monitor, with graph, timestamp, export in CSV or JSON.
 
-[https://mediacad.ac-nantes.fr/m/18544](https://mediacad.ac-nantes.fr/m/18544)
+[https://mediacad.ac-nantes.fr/m/18958](https://mediacad.ac-nantes.fr/m/18958)
 
 # simulators
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_launch_CircuitJS.jpg)
