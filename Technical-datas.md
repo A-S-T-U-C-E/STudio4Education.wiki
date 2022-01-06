@@ -10,6 +10,16 @@ function "loadBlocks"
 store toolbox width
 function "fullToolbox"
 
+**board**
+
+name of selected board
+function "Code.changeBoard"
+
+**boardIndex**
+
+index of selected board in board list
+function "Code.changeBoard"
+
 **keyMap**
 
 store keyboard navigation preset
