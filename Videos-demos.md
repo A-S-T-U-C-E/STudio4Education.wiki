@@ -1,4 +1,13 @@
-# moniteur série
+# complete model for IoT / maquette complète d'IdO
+![](https://github.com/A-S-T-U-C-E/S4E_Electron/blob/master/documentation/S4E_example_Grove_shield.jpg)
+
+_Validation de l'utilisation de STudio4Eduction pour programmer une carte ST sur shield Grove, et y connecter des capteurs facilement pour communiquer en WiFi, héberger un site web fournissant des données. Le début de l'IdO (enfin Internet des Objets, ou IoT)._
+
+Use of STudio4Eduction to program an ST board on a Grove shield, and connect sensors easily to it to communicate via WiFi, host a website providing data. The beginning of the IoT (Internet of Things).
+
+[https://mediacad.ac-nantes.fr/m/18958](https://mediacad.ac-nantes.fr/m/19127)
+
+# serial monitor / moniteur série
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_serial_monitor.jpg)
 
 _Grâce à l'API intégrée à Chrome/Chromium depuis plusieurs versions, il est maintenant possible de communiquer avec les ports USB et donc de récupérer de la donnée. Voilà donc le moniteur série nouvelle version, avec graphique, horodatage, export en CSV ou JSON._
@@ -7,7 +16,7 @@ Thanks to the API integrated in Chrome/Chromium since several versions, it is no
 
 [https://mediacad.ac-nantes.fr/m/18958](https://mediacad.ac-nantes.fr/m/18958)
 
-# simulators
+# simulators / simulateurs
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_launch_CircuitJS.jpg)
 
 _Plusieurs simulateurs et outils vont venir étoffer le logiciel pour qu’il soit assez complet pour tous les publics. Le premier est l’excellent CircuitJS qui permet de simuler des circuits électroniques._
@@ -18,7 +27,7 @@ Several simulators and tools will be added to the software to make it complete e
 
 [https://mediacad.ac-nantes.fr/m/18598](https://mediacad.ac-nantes.fr/m/18598)
 
-# accessibility
+# accessibility / accessibilité
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_accessibility.jpg)
 
 _Accessibilité : modification des types et tailles de polices, des couleurs, dans les zones les plus utilisées._
@@ -27,7 +36,7 @@ Accessibility: modification of font types and sizes, colours, in the most used a
 
 [https://mediacad.ac-nantes.fr/m/18544](https://mediacad.ac-nantes.fr/m/18544)
 
-# categories in URL
+# categories in URL / catégories dans la barre URL
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_toolboxids_in_URL.jpg)
 
 _Préparation : sélection des catégories et possibilité de créer des raccourcis pour paramétrer l'espace de travail simplement._
@@ -36,7 +45,7 @@ Preparation: selection of categories and possibility to create shortcuts to easi
 
 [https://mediacad.ac-nantes.fr/m/18717](https://mediacad.ac-nantes.fr/m/18717)
 
-# skill levels
+# skill levels / niveaux de compétence
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_demo_skill_levels.jpg)
 
 _Le logiciel compte maintenant 3 niveaux d'apprentissage permettant aux débutants (niveau 1) de n'avoir par défaut que l'interface graphique qui emplit tout l'espace, cela permet de ne se concentrer que sur l'essentiel. Ensuite le niveau 2 est plutôt réservé à ceux qui connaissent et qui vont aller plus loin. Du coup, on utilise des menus pour simplifier le rangement et apparaissent les menus d'outils ainsi que que de contrôle du port USB. Mais surtout il leur est permis de faire modifications et de comparer avec le code initial. Enfin le niveau 3 est réservé à ceux qui ont l'habitude manipuler des menus, et veulent échanger des données. Pour cela différents modules de serveurs apparaissent et vont permettre de rentrer dans "l'Internet des Objets" (IdO en français, IoT pour le reste du monde)._
@@ -45,7 +54,7 @@ The software now has 3 learning levels allowing beginners (level 1) to have by d
 
 [https://mediacad.ac-nantes.fr/m/18512](https://mediacad.ac-nantes.fr/m/18512)
 
-# responsive design
+# responsive design / interface fluide
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_responsive_design.jpg)
 
 _Simplification de l'interface._
