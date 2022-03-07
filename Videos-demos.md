@@ -7,6 +7,16 @@ Use of STudio4Eduction to program an ST board on a Grove shield, and connect sen
 
 [https://mediacad.ac-nantes.fr/m/18958](https://mediacad.ac-nantes.fr/m/19127)
 
+# interface themes / thèmes visuels pour l'interface
+![](https://github.com/A-S-T-U-C-E/S4E_Electron/blob/master/documentation/S4E_themes.jpg)
+
+_Création de thèmes pour l'interface du logiciel ainsi que pour l'éditeur de code. Au-delà de l'aspect esthétique, cela va permettre d'améliorer l'ergonomie pour les difficultés visuelles. Pour l'instant 4 thèmes sont implémentés, mais maintenant que ça fonctionne tout le monde peut améliorer le principe pour aider les utilisateurs à avoir un environnement qui s'adapte à eux (et non l'inverse !)._
+
+Creation of themes for the software interface and the code editor. Beyond the aesthetic aspect, this will improve the ergonomics for visual difficulties. For the moment 4 themes are implemented, but now that it works everyone can improve the principle to help users have an environment that adapts to them (and not the other way around!).
+
+[https://mediacad.ac-nantes.fr/m/19684](https://mediacad.ac-nantes.fr/m/19684)
+
+
 # serial monitor / moniteur série
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_serial_monitor.jpg)
 
