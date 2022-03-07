@@ -7,6 +7,15 @@ Use of STudio4Eduction to program an ST board on a Grove shield, and connect sen
 
 [https://mediacad.ac-nantes.fr/m/18958](https://mediacad.ac-nantes.fr/m/19127)
 
+# keyword filtering system / filtrages par mot clé
+![](https://github.com/A-S-T-U-C-E/S4E_Electron/blob/master/documentation/S4E_filters.jpg)
+
+_Système de filtrages par mot clé. Tous les blocs et toutes les catégories ont maintenant un tag avec le numéro de niveau auquel ils sont destinés, cela permet de filtrer les blocs visibles par les débutants, etc. En plus ces filtres permettent de trier les catégories qui contiennent des blocs correspondant au(x) mot(x) clé sélectionné(s), voire même ne garder que les blocs utiles._
+
+Keyword filtering system. All blocks and categories now have a tag with the level number they are intended for, this allows to filter the blocks visible by beginners, etc. In addition these filters allow to sort the categories that contain blocks corresponding to the selected keyword(s), or even to keep only useful blocks.
+
+[https://mediacad.ac-nantes.fr/m/19685](https://mediacad.ac-nantes.fr/m/19685)
+
 # interface themes / thèmes visuels pour l'interface
 ![](https://github.com/A-S-T-U-C-E/S4E_Electron/blob/master/documentation/S4E_themes.jpg)
 
