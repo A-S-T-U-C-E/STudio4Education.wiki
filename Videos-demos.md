@@ -1,4 +1,4 @@
-# save or import blocks in workspace / sauvegarder ou importer des blocs
+# backpack category with enhanced features / catégorie 'sacs à dos' avec des fonctions améliorées
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_backpack.jpg)
 
 _Utilisation du 'sac à dos', ou chutier, avec des fonctionnalités avancées pour simplifier la programmation, ou bien mettre à disposition certains blocs._
