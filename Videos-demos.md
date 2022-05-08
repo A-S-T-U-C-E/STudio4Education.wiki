@@ -1,3 +1,30 @@
+# save or import blocks in workspace / sauvegarder ou importer des blocs
+![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_backpack.jpg)
+
+_Utilisation du 'sac à dos', ou chutier, avec des fonctionnalités avancées pour simplifier la programmation, ou bien mettre à disposition certains blocs._
+
+Use of the 'backpack', with advanced features to simplify programming, or to make certain blocks available.
+
+[https://mediacad.ac-nantes.fr/m/20116](https://mediacad.ac-nantes.fr/m/20116)
+
+# save or import blocks in workspace / sauvegarder ou importer des blocs
+![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_save_and_load_block.jpg)
+
+_Enregistrer un bloc dans un fichier ou bien ouvrir pour insérer dans l'espace de travail._
+
+Save a block to a file or open to insert into the workspace.
+
+[https://mediacad.ac-nantes.fr/m/20115](https://mediacad.ac-nantes.fr/m/20115)
+
+# accessibility feature with "pick'n'place" / accessibilité avec la fonction "prends & place"
+![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_pick_and_place.jpg)
+
+_Pour éviter le drag'n'drop, parfois difficile pour les enfants, voilà l'utilisation du clic-droit uniquement._
+
+To avoid drag'n'drop, sometimes difficult for children, here is the use of the right-click only.
+
+[https://mediacad.ac-nantes.fr/m/20114](https://mediacad.ac-nantes.fr/m/20114)
+
 # complete model for IoT / maquette complète d'IdO
 ![](https://github.com/A-S-T-U-C-E/S4E_Electron/blob/master/documentation/S4E_example_Grove_shield.jpg)
 
