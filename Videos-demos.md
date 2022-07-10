@@ -1,3 +1,12 @@
+# from SysML to S4E configuration, Draw.io use / du SysML aux blocs, utilisation de Draw.io
+![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_SysML_import.jpg)
+
+_Utilisation de Diagrams.net (ex-Draw.io) afin de réaliser un IBD, dont sont extraits des informations pour paramétrer automatiquement les blocs dans Studio4Education à l'aide des mots clés._
+
+Use of Diagrams.net (ex-Draw.io) to make an IBD SysML diagram, from which information is extracted to automatically set up the blocks in Studio4Education using the keywords.
+
+[https://mediacad.ac-nantes.fr/m/20321](https://mediacad.ac-nantes.fr/m/20321)
+
 # backpack category with enhanced features / catégorie 'sacs à dos' avec des fonctions améliorées
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_backpack.jpg)
 
