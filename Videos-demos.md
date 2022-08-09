@@ -1,3 +1,30 @@
+# local or global variable choice / étendue globale ou locale des variables
+![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_variable_global_local.jpg)
+
+_Les variables sont par défaut 'globales', déclarées en en-tête du programme elles sont valables pour toutes les fonctions. Un nouveau bloc permet de leur attribuer une étendue globale, par défaut donc, ou locale, c'est à dire existant seulement dans la fonction dans laquelle on la déclare._
+
+The variables are by default 'global', declared in the header of the program they are valid for all functions. A new block allows you to give them a global scope, by default, or a local scope, i.e. existing only in the function in which you declare it.
+
+[https://mediacad.ac-nantes.fr/m/20697](https://mediacad.ac-nantes.fr/m/20697)
+
+# workspace minimap / mini carte de l'espace de travail
+![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_minimap_resize.jpg)
+
+_Activation ou pas d'une mini carte qui reproduit tous les blocs posés dans l'espace de travail principal. Les déplacements sont aussi synchronisés, et la surbrillance bleu permet de glisser en accéléré dans l'espace de travail._
+
+Activation or not of a minimap tool which reproduces all the blocks placed in the main workspace. The movements are also synchronised, and the blue highlighting allows to drag in accelerated mode in the workspace.
+
+[https://mediacad.ac-nantes.fr/m/20696](https://mediacad.ac-nantes.fr/m/20696)
+
+# instances
+![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_instances.jpg)
+
+_L'utilisation des instances simplifie la programmation en attribuant un nom à un objet particulier, comme un servomoteur, mais permet aussi de nommer chacun différemment pour savoir exactement sur lequel on agit._
+
+Using instances simplifies programming by giving a name to a particular object, such as a servo motor, but also allows you to name each one differently so you know exactly which one you are working on.
+
+[https://mediacad.ac-nantes.fr/m/20698](https://mediacad.ac-nantes.fr/m/20698)
+
 # from SysML to S4E configuration, Draw.io use / du SysML aux blocs, utilisation de Draw.io
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_SysML_import.jpg)
 
@@ -60,7 +87,6 @@ _Création de thèmes pour l'interface du logiciel ainsi que pour l'éditeur de 
 Creation of themes for the software interface and the code editor. Beyond the aesthetic aspect, this will improve the ergonomics for visual difficulties. For the moment 4 themes are implemented, but now that it works everyone can improve the principle to help users have an environment that adapts to them (and not the other way around!).
 
 [https://mediacad.ac-nantes.fr/m/19684](https://mediacad.ac-nantes.fr/m/19684)
-
 
 # serial monitor / moniteur série
 ![](https://github.com/A-S-T-U-C-E/STudio4Education/blob/master/documentation/S4E_serial_monitor.jpg)
